@@ -3,9 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore projects by Paul Eba, a front-end web developer building responsive websites and interactive web components.">
-  <title>Projects | Paul Eba</title>
-  <link rel="icon" type="image/png" href="images/frontend.jpeg">
+  <meta name="description" content="Explore front-end web projects by Paul Eba, including Explore Africa, 8 Stages of Life, and personal portfolio builds.">
+  <title>Projects | Paul Eba — Front-End Web Developer</title>
+
+  <!-- Crisp SVG Monogram Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23142129'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-weight='700' fill='%23d4a359'%3EPE%3C/text%3E%3C/svg%3E">
+
+  <!-- Open Graph & Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Paul Eba — Front-End Web Developer">
+  <meta property="og:description" content="Selected web development projects built with HTML, CSS, JavaScript, and React.">
+  <meta property="og:image" content="https://paulebaakpa.github.io/mywebsite/images/frontend.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projects | Paul Eba — Front-End Web Developer">
+  <meta name="twitter:description" content="Selected web development projects built with HTML, CSS, JavaScript, and React.">
+
   <link rel="preconnect" href="https://cdnjs.cloudflare.com">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="style.css">
@@ -31,99 +43,61 @@
   </header>
 
   <main>
-    <section class="page-hero">
-      <div class="container reveal">
-        <p class="breadcrumb"><a href="index.html">Home</a> / Projects</p>
-        <p class="section-label">Portfolio</p>
-        <h1 class="section-title">Projects that reflect my craft.</h1>
-        <p>A collection of responsive websites and interactive web experiences built with HTML, CSS, JavaScript, and React.</p>
-      </div>
-    </section>
-
     <section class="section">
       <div class="container">
+        <div class="center section-heading--center reveal">
+          <p class="section-label">Portfolio</p>
+          <h1 class="section-title">Selected Projects</h1>
+          <div class="svg-divider" aria-hidden="true">
+            <svg viewBox="0 0 240 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="0" y1="8" x2="96" y2="8" stroke="currentColor" stroke-opacity="0.28" stroke-width="1.5"/>
+              <path d="M112 8L120 2L128 8L120 14L112 8Z" stroke="var(--color-highlight, #d4a359)" stroke-width="1.75"/>
+              <circle cx="140" cy="8" r="2.5" fill="var(--color-accent, #c86d3b)"/>
+              <line x1="154" y1="8" x2="240" y2="8" stroke="currentColor" stroke-opacity="0.28" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <p class="section-intro">Responsive websites and interactive interfaces built with HTML, CSS, JavaScript, and React.</p>
+        </div>
+
         <div class="grid-3 reveal">
           <article class="card project-card">
-            <img src="images/freudian.jpg" alt="8 Stages of Life website screenshot" class="project-img">
+            <img src="images/freudian.jpg" alt="8 Stages of Life project preview" width="800" height="500" loading="lazy" class="project-img">
             <div class="project-body">
               <h3>8 Stages of Life</h3>
-              <p>An interactive educational website exploring human development stages through clear structure, engaging content, and responsive design.</p>
+              <p>An interactive educational website presenting human development stages with structured content and engaging layouts.</p>
               <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
               <div class="project-links">
                 <a href="https://paulebaakpa.github.io/8-stages-of-life/" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a href="contact.html" class="btn btn-secondary btn-sm">Inquire</a>
               </div>
             </div>
           </article>
 
           <article class="card project-card">
-            <img src="images/frontend.jpeg" alt="Explore Africa platform screenshot" class="project-img">
+            <img src="images/frontend.jpeg" alt="Explore Africa project preview" width="800" height="500" loading="lazy" class="project-img">
             <div class="project-body">
               <h3>Explore Africa</h3>
-              <p>A visually immersive and responsive platform showcasing African heritage, landmarks, and cultural insights with modern layouts.</p>
-              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Responsive</span></div>
+              <p>A multi-page destination and cultural showcase featuring Morocco, the Sahara Desert, Kenya, South Africa, and Nigeria.</p>
+              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">React</span></div>
               <div class="project-links">
                 <a href="https://paulebaakpa.github.io/explore-africa/" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                <a href="contact.html" class="btn btn-secondary btn-sm">Inquire</a>
               </div>
             </div>
           </article>
 
           <article class="card project-card">
-            <img src="images/potfolio.jpeg" alt="Personal portfolio website screenshot" class="project-img">
+            <img src="images/potfolio.jpeg" alt="Portfolio website project preview" width="800" height="500" loading="lazy" class="project-img">
             <div class="project-body">
               <h3>Personal Portfolio</h3>
-              <p>A clean, modern portfolio website designed to present front-end skills, featured work, and professional contact information.</p>
-              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+              <p>A responsive developer portfolio with design tokens, dark/light mode support, scroll reveals, and form integration.</p>
+              <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span></div>
               <div class="project-links">
-                <a href="index.html" class="btn btn-primary btn-sm">View Site</a>
+                <a href="index.html" class="btn btn-primary btn-sm">Home View</a>
+                <a href="contact.html" class="btn btn-secondary btn-sm">Hire Me</a>
               </div>
             </div>
           </article>
-
-          <article class="card project-card">
-            <img src="images/library.jpg" alt="Library management interface preview" class="project-img">
-            <div class="project-body">
-              <h3>Library Management UI</h3>
-              <p>A web interface concept for managing book inventories and users, focused on clear information hierarchy and usability.</p>
-              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
-              <div class="project-links">
-                <a href="contact.html" class="btn btn-secondary btn-sm">Request Details</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card project-card">
-            <img src="images/encoding.jpeg" alt="Web development workspace preview" class="project-img">
-            <div class="project-body">
-              <h3>Interactive Web Components</h3>
-              <p>A collection of reusable front-end components including navigation patterns, cards, forms, and interactive UI elements.</p>
-              <div class="tags"><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">CSS</span></div>
-              <div class="project-links">
-                <a href="contact.html" class="btn btn-secondary btn-sm">Discuss Project</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card project-card">
-            <img src="images/laptop.jpeg" alt="Responsive website design preview" class="project-img">
-            <div class="project-body">
-              <h3>Responsive Landing Pages</h3>
-              <p>Modern landing page templates built with mobile-first principles, strong typography, and conversion-focused layouts.</p>
-              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Responsive</span></div>
-              <div class="project-links">
-                <a href="contact.html" class="btn btn-secondary btn-sm">Work With Me</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta">
-      <div class="container reveal">
-        <h2>Need a front-end developer?</h2>
-        <p>I can help you build responsive websites and interactive components that deliver great user experiences.</p>
-        <div class="hero-actions" style="justify-content:center; margin-bottom:0;">
-          <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
         </div>
       </div>
     </section>
