@@ -319,3 +319,18 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+
+/* ========================================================================
+     7. PRINCIPLE CARDS ACCORDION (about.html)
+     ======================================================================== */
+  const principleCards = document.querySelectorAll(".principle-card");
+  if (principleCards.length > 0) {
+    principleCards.forEach((card) => {
+      card.addEventListener("toggle", () => {
+        if (!card.open) return;
+        principleCards.forEach((other) => {
+          if (other !== card) other.open = false;
+        });
+      });
+    });
+  }

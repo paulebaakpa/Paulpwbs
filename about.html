@@ -89,18 +89,56 @@
           </div>
         </div>
         <div class="grid-3 reveal">
-          <div class="card">
-            <h3>Clarity &amp; Structure</h3>
-            <p>Organizing semantic HTML, consistent typography, and reusable CSS variables before adding complex effects.</p>
-          </div>
-          <div class="card">
-            <h3>Iterative Refinement</h3>
-            <p>Testing layouts locally, inspecting responsive breakpoints, and improving components step by step.</p>
-          </div>
-          <div class="card">
-            <h3>Practical Performance</h3>
-            <p>Keeping pages fast, lightweight, and reliable across everyday connections and devices.</p>
-          </div>
+          <details class="card principle-card" open>
+            <summary class="principle-summary">
+              <div>
+                <h3>Clarity &amp; Structure</h3>
+                <p>Organizing semantic HTML, consistent typography, and reusable CSS variables before adding complex effects.</p>
+              </div>
+              <span class="principle-toggle" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></span>
+            </summary>
+            <div class="principle-details">
+              <ul>
+                <li><strong>Semantic Landmarks:</strong> Clean <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, and ARIA labels for screen readers and SEO.</li>
+                <li><strong>Design Tokens:</strong> Centralized color, spacing, and radius variables so light and dark themes stay consistent.</li>
+                <li><strong>Predictable Grids:</strong> Uniform card aspect ratios and modular utility classes across all pages.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="card principle-card">
+            <summary class="principle-summary">
+              <div>
+                <h3>Iterative Refinement</h3>
+                <p>Testing layouts locally, inspecting responsive breakpoints, and improving components step by step.</p>
+              </div>
+              <span class="principle-toggle" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></span>
+            </summary>
+            <div class="principle-details">
+              <ul>
+                <li><strong>Breakpoint Audits:</strong> Checking mobile (<code>375px</code>), tablet (<code>768px</code>), and desktop (<code>1280px+</code>) layouts in DevTools.</li>
+                <li><strong>Clean Version Control:</strong> Focused Git commits per feature so updates deploy cleanly to GitHub Pages.</li>
+                <li><strong>Progressive Polish:</strong> Adding scroll reveals, form validation, and keyboard focus states after core layout stability.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="card principle-card">
+            <summary class="principle-summary">
+              <div>
+                <h3>Practical Performance</h3>
+                <p>Keeping pages fast, lightweight, and reliable across everyday connections and devices.</p>
+              </div>
+              <span class="principle-toggle" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></span>
+            </summary>
+            <div class="principle-details">
+              <ul>
+                <li><strong>Zero Heavy Frameworks:</strong> Fast-loading vanilla HTML, CSS, and modular JavaScript with minimal overhead.</li>
+                <li><strong>Optimized Media:</strong> Explicit image dimensions and <code>loading="lazy"</code> to prevent layout shifts.</li>
+                <li><strong>Accessible Motion:</strong> GPU-friendly <code>transform</code>/<code>opacity</code> animations that respect <code>prefers-reduced-motion</code>.</li>
+              </ul>
+            </div>
+          </details>
         </div>
       </div>
     </section>
